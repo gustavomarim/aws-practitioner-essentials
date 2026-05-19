@@ -264,6 +264,33 @@
 
 ---
 
+## 11 · Serviços Adicionais do Escopo
+
+| Serviço / Conceito | O que é | Quando usar |
+|--------------------|---------|------------|
+| **Console de Gerenciamento** | Interface web visual da AWS | Acesso manual, exploração e configuração pontual |
+| **AWS CLI** | Linha de comando para todos os serviços | Automação, scripts, acesso sem interface gráfica |
+| **SDK / APIs** | Bibliotecas por linguagem para integração com AWS | Aplicações que precisam interagir com serviços AWS via código |
+| **IaC (CloudFormation)** | Provisionamento declarativo via YAML/JSON | Infra repetível, versionada e auditável |
+| **AWS Step Functions** | Orquestra fluxos com máquina de estados | Coordenar múltiplos serviços com lógica de retry e condições |
+| **Amazon Connect** | Central de atendimento na nuvem | Contact center por telefone/chat sem infraestrutura física |
+| **Amazon SES** | Envio de email em escala | Emails transacionais, campanhas, notificações automáticas |
+| **AWS CodeBuild** | Serviço de build gerenciado (CI) | Compilar, testar e empacotar código sem servidor de build próprio |
+| **AWS CodePipeline** | Orquestra pipeline de CI/CD completo | Automatizar source → build → test → deploy de ponta a ponta |
+| **Amazon AppStream 2.0** | Streaming de apps desktop no navegador | Disponibilizar apps Windows sem instalação local |
+| **Amazon WorkSpaces** | Desktops virtuais (VDI) na nuvem | Trabalho remoto seguro, substituir desktops físicos |
+| **AWS Amplify** | Plataforma para apps web e mobile | Frontend React/Angular/Vue com backend AWS integrado |
+| **AWS AppSync** | API GraphQL gerenciada | Dados em tempo real, múltiplas fontes em um só endpoint |
+| **AWS IoT Core** | Conecta e gerencia dispositivos IoT na nuvem | Sensores, atuadores e dispositivos conectados em escala |
+| **Amazon Cognito** | Autenticação e gestão de usuários para apps | Login social (Google, Facebook) ou próprio sem código de auth |
+| **AWS Directory Service** | Microsoft Active Directory gerenciado | Integrar AWS com AD corporativo existente |
+| **AWS RAM** (Resource Access Manager) | Compartilha recursos entre contas | Compartilhar subnets, Transit Gateway entre contas de uma Org |
+| **AWS Elastic Disaster Recovery** | Réplica contínua para DR com failover em minutos | RPO em segundos, RTO em minutos — DR mais rápido que restore de backup |
+| **Service Quotas** | Visualiza e solicita aumento de limites da AWS | Verificar limites antes de escalar recursos |
+| **AWS Well-Architected Tool** | Avalia arquiteturas contra os 6 pilares | Revisar e identificar riscos em workloads existentes |
+
+---
+
 ## Comparações Rápidas — Armadilhas do Exame
 
 | Situação | NÃO confundir | Resposta certa |
@@ -287,3 +314,10 @@
 | Treinar modelo ML próprio | Bedrock | **SageMaker** |
 | Migrar servidor para EC2 | DMS | **Application Migration Service** |
 | Migrar banco de dados | MGN | **DMS** |
+| Orquestrar fluxo entre serviços | SQS | **Step Functions** |
+| Login de usuários em app web | IAM | **Cognito** |
+| DR com failover rápido (minutos) | AWS Backup | **Elastic Disaster Recovery** |
+| Verificar limites de serviço | Config | **Service Quotas** |
+| Revisar arquitetura contra pilares | Trusted Advisor | **Well-Architected Tool** |
+| Enviar email em escala | SNS | **SES** |
+| Central de atendimento telefônico | Chime | **Amazon Connect** |

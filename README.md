@@ -20,7 +20,7 @@ Guia completo em português para o exame **AWS Certified Cloud Practitioner (CLF
 
 | Domínio | Peso | Módulos |
 |---------|:----:|---------|
-| Tecnologia e Serviços | **34%** | [Computação](02-computacao.md) · [Rede](03-rede-e-entrega-de-conteudo.md) · [Armazenamento](04-armazenamento.md) · [Banco de Dados](05-banco-de-dados.md) · [IA e Analytics](06-ia-ml-e-analytics.md) · [Migração](10-migracao-e-adocao-da-nuvem.md) |
+| Tecnologia e Serviços | **34%** | [Computação](02-computacao.md) · [Rede](03-rede-e-entrega-de-conteudo.md) · [Armazenamento](04-armazenamento.md) · [Banco de Dados](05-banco-de-dados.md) · [IA e Analytics](06-ia-ml-e-analytics.md) · [Migração](10-migracao-e-adocao-da-nuvem.md) · [Serviços Adicionais](11-servicos-adicionais.md) |
 | Segurança e Conformidade | **30%** | [Segurança e Conformidade](07-seguranca-e-conformidade.md) · [Monitoramento e Governança](08-monitoramento-e-governanca.md) |
 | Conceitos de Nuvem | **24%** | [Conceitos de Nuvem](01-conceitos-de-nuvem.md) |
 | Faturamento e Suporte | **12%** | [Preços, Faturamento e Suporte](09-precos-faturamento-e-suporte.md) |
@@ -41,6 +41,7 @@ Guia completo em português para o exame **AWS Certified Cloud Practitioner (CLF
 | 08 | [Monitoramento e Governança](08-monitoramento-e-governanca.md) | CloudWatch · CloudTrail · Organizations · Control Tower · Trusted Advisor |
 | 09 | [Preços, Faturamento e Suporte](09-precos-faturamento-e-suporte.md) | Modelos de preço EC2 · Cost Explorer · Budgets · Planos de Suporte |
 | 10 | [Migração e Adoção da Nuvem](10-migracao-e-adocao-da-nuvem.md) | CAF · 7Rs · Migration Hub · Application Migration Service · DMS |
+| 11 | [Serviços Adicionais do Escopo](11-servicos-adicionais.md) | Step Functions · Connect · SES · CodeBuild · CodePipeline · WorkSpaces · Amplify · Cognito · IoT Core · Elastic DR · Service Quotas |
 
 ---
 
@@ -68,5 +69,9 @@ O [**Mapa Geral — O Que Usar e Quando**](mapa-geral.md) reúne todos os servi�
 
 | Recurso | Descrição |
 |---------|-----------|
-| [AWS Skill Builder — Cloud Practitioner (gratuito)](https://skillbuilder.aws/category/getstarted?page=1&examCertificationName=AWS+Certified+Cloud+Practitioner&accessTier=free) | Cursos oficiais da AWS para solidificar a base teórica, gratuitos e em inglês |
+| [Guia Oficial do Exame CLF-C02 (PDF)](https://d1.awsstatic.com/pt_BR/training-and-certification/docs-cloud-practitioner/AWS-Certified-Cloud-Practitioner_Exam-Guide.pdf) | Fonte primária: domínios, pesos, declarações de tarefas e lista completa de serviços no escopo |
+| [AWS Overview Whitepaper](https://d1.awsstatic.com/whitepapers/pt_BR/aws-overview.pdf) | Visão geral oficial de todos os serviços AWS — leitura recomendada para consolidar o conteúdo |
+| [AWS Skill Builder — Cursos Cloud Practitioner](https://skillbuilder.aws/search?searchText=aws-cloud-practitioner-essentials-portuguese&showRedirectNotFoundBanner=true) | Cursos oficiais em português para solidificar a base teórica |
+| [AWS Skill Builder — Gratuitos Cloud Practitioner](https://skillbuilder.aws/category/getstarted?page=1&examCertificationName=AWS+Certified+Cloud+Practitioner&accessTier=free) | Filtro de cursos gratuitos específicos para a certificação |
 | [Simulados em Português — Udemy](https://www.udemy.com/course/aws-practitioner-em-portugues/) | Curso com simulados em português, ideal para praticar no formato real do exame |
+| [Glossário da AWS](https://docs.aws.amazon.com/pt_br/glossary/latest/reference/glos-chap.html) | Definições oficiais de termos e conceitos AWS em português |
